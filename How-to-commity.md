@@ -1,6 +1,10 @@
-1. Codziennie commit typu - CO ZROBIŁEM WCZORAJ:
-                            CO ZROBIĘ DZISIAJ:
-                            Z CZYM MIAŁEM PROBLEMY:
+1. Codziennie commit typu: 
+
+CO ZROBIŁEM WCZORAJ:                  
+CO ZROBIĘ DZISIAJ:
+Z CZYM MIAŁEM PROBLEMY:
+
+
 2. Raz na tydzień commit z większym kawałkiem kodu 
 
 LUB

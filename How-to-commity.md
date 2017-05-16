@@ -1,4 +1,6 @@
-1. Codziennie commit typu - dziś zrobiłem A/plany na jutro A.B.C.D.ee
+1. Codziennie commit typu - CO ZROBIŁEM WCZORAJ:
+                            CO ZROBIĘ JUTRO:
+                            Z CZYM MIAŁEM PROBLEMY:
 2. Raz na tydzień commit z większym kawałkiem kodu 
 
 LUB
